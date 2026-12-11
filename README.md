@@ -49,6 +49,6 @@ The repository is `shellmatthewk/shellmatthewk.github.io`, and GitHub Pages
 publishes from the root of the `gh-pages` branch. The deploy command requires
 the configured Git remote and GitHub access.
 
-GitHub and LinkedIn links appear on the home and contact pages. Before
-publishing, replace the placeholder email, Google Scholar, and CV labels on
-the contact page with your real links. No publication URLs are assumed.
+GitHub, LinkedIn, and Google Scholar links appear on the home and contact
+pages. Before publishing, replace the placeholder email and CV labels on the
+contact page with your real links. No publication URLs are assumed.
